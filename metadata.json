@@ -1,0 +1,6 @@
+{
+  "name": "Catch the Devil's Food Cake Ingredients",
+  "description": "An educational catching game where players catch correct ingredients for a Devil's Food Cake and avoid distractors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
